@@ -1,4 +1,4 @@
-# Road Safety Dashboards Project
+# Road Safety Report Project
 
 End-to-end road safety analytics project using SQL, Power BI, and Excel to analyse UK accident and casualty data.
 
