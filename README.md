@@ -11,4 +11,4 @@ End-to-end road safety analytics project using SQL, Power BI, and Excel to analy
 - Table planning 
 
 For a detailed project overview, methodology, and insights, please visit my Notion portfolio.
-Notion portfolio -  https://nathan-langlais-data-analyst-portfolio.notion.site/Nathan-Langlais-Data-Analyst-Portfolio-3724f800a78680ffb3bdcdb1bc13eb3d
+https://nathan-langlais-data-analyst-portfolio.notion.site/Nathan-Langlais-Data-Analyst-Portfolio-3724f800a78680ffb3bdcdb1bc13eb3d
